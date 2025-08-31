@@ -4,7 +4,7 @@
 const TelegramBot = require('node-telegram-bot-api');
 
 // Вставьте сюда токен, который вы получили от BotFather
-const token = 'ВАШ_ТОКЕН_ОТ_BOTFATHER';
+const token = '8243648446:AAFVzamtCPrl8NGNVDOPL9icuAgUgDt2ykk';
 
 // Создаём бота в режиме polling (опрос сервера Telegram)
 const bot = new TelegramBot(token, { polling: true });
